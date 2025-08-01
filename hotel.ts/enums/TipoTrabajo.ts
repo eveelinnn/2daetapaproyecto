@@ -1,0 +1,5 @@
+export enum TipoTrabajo {
+    INSTALACION = "INSTALACION",
+    MANTENIMIENTO = "MANTENIMIENTO",
+    INSPECCION = "INSPECCION"
+}
